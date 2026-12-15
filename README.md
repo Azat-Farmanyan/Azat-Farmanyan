@@ -50,6 +50,19 @@ My main stack is **Angular**, **TypeScript**, and **RxJS**. I also work with **R
 
 ---
 
+### Project — Lovely Invite
+
+My startup: a platform for **digital event invitations** — weddings, birthdays, gender parties, and more.
+
+Guests open a shareable invite page, RSVP online, and (optionally) see a seating plan. Clients manage invitations, guests, and content; admins handle users, pricing, and assets.
+
+**Stack:** Angular · TypeScript · Node.js / Express · MongoDB · Cloudflare R2  
+**Also:** multi-language invites (`ka` / `ru` / `en` / `hy`), RSVP, seating charts, admin panel, image uploads
+
+[Live site](https://lovely-invite.vercel.app) · [API](https://lovely-invite-back.vercel.app)
+
+---
+
 ### Experience
 
 | Period | Role | Company |
