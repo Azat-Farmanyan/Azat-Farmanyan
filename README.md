@@ -1,38 +1,95 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Azat Farmanyan
-======================================================================================================================================
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D36,50:1B4F72,100:1488CC&height=160&section=header&text=Azat%20Farmanyan&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" alt="Azat Farmanyan" />
+</div>
 
-Angular Developer
-------------------
+<p align="center">
+  <strong>Software Engineer</strong> · Angular · React · Node.js<br />
+  4+ years building fast, scalable web apps
+</p>
 
-I am Azat Farmanyan, a developer with a focus on frontend and attention to detail. I specialize in creating user-friendly and high-performance web applications using Angular, TypeScript, SCSS, Node.js, and REST API. I am skilled in designing architecture, optimizing loading and performance, and making interfaces adaptive and intuitive. I care about clean and readable code, using lazy loading, state management, modular structure, and testing. It is important for me that the product is reliable, maintainable, and enjoyable for the end user.
+<p align="center">
+  <a href="https://azatfarmanyan.netlify.app/">Portfolio</a> ·
+  <a href="https://linkedin.com/in/azat-farmanyan">LinkedIn</a> ·
+  <a href="https://github.com/Azat-Farmanyan">GitHub</a> ·
+  <a href="https://t.me/AzatFarmanyan">Telegram</a> ·
+  <a href="mailto:azat.farmanyan905@gmail.com">Email</a>
+</p>
 
-By choosing me, you get a developer who not only writes code but deeply understands business needs and cares about the final result. I am capable of working in a team, proposing solutions, bringing projects to perfection, and taking responsibility. From my side, you can expect stability, engagement, and genuine passion for what I do.
+---
+
+### About
+
+I build user-friendly, high-performance web applications with a focus on clean architecture, real-time UIs, and maintainable code.
+
+My main stack is **Angular**, **TypeScript**, and **RxJS**. I also work with **React**, **Node.js**, and **GraphQL** when the product needs it.
+
+- Complex admin panels and CRM systems  
+- Performance work (lazy loading, lighter bundles, faster load times)  
+- REST / GraphQL APIs and WebSockets  
+- Close work with product, design, and QA  
+
+---
 
 ### Skills
 
-
 <p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://angular.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" width="36" height="36" alt="Angular" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a><a href="https://webpack.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/webpack-colored.svg" width="36" height="36" alt="Webpack" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a><a href="https://www.adobe.com/uk/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored.svg" width="36" height="36" alt="Illustrator" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" width="36" height="36" alt="Angular" />
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" />
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" />
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rxjs/rxjs-original.svg" width="36" height="36" alt="RxJS" />
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="Node.js" />
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" />
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" />
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" />
 </p>
 
+**Frontend:** Angular, React, Ionic, TypeScript, JavaScript, RxJS, NgRx, HTML, CSS/SCSS, Material, Taiga UI, DevExtreme, PrimeNG  
+**Backend:** Node.js, Express, GraphQL, Docker, C#, .NET  
+**Other:** REST, WebSockets, Jest, Git, GitLab CI/CD, Figma
 
-### Socials
+---
 
-Tel: +995 (592) 477 775 <br>
-Gmail: azat.farmanyan905@gmail.com <br>
-Telegram: https://t.me/AzatFarmanyan <br>
-Linkedin: http://linkedin.com/in/azat-farmanyan <br>
-GitHub: https://github.com/Azat-Farmanyan <br>
-Portfolio: https://azatfarmanyan.netlify.app/ <br>
+### Experience
 
-### Badges
+| Period | Role | Company |
+| --- | --- | --- |
+| Aug 2025 – now | Angular Developer | [True Gamers / IZI.IS](https://truegamers.ru/) |
+| Apr 2025 – Sep 2025 | Full Stack (Angular / Node.js) | [Background Digital](https://background.digital/) |
+| Oct 2024 – Sep 2025 | Angular Developer | [Rick Masters](http://rikmasters.ru/) |
+| Mar 2024 – Dec 2024 | Full Stack (Angular / Node.js) | [Background Digital](https://background.digital/) |
+| Jan 2023 – Mar 2024 | Angular Developer | [CyberiaSoft](https://www.cyberiasoft.com/) |
+| Jun 2022 – May 2023 | Angular Developer | [GeoAlphaSolution](https://geoalphasolutions.com) |
 
-<b>My GitHub Stats</b>
+---
 
-<a href="http://www.github.com/Azat-Farmanyan"><img src="https://github-readme-stats.vercel.app/api?username=Azat-Farmanyan&show_icons=true&hide=&count_private=true&title_color=3382ed&text_color=3382ed&icon_color=14b8a6&bg_color=ffffff&hide_border=true&show_icons=true" alt="Azat-Farmanyan's GitHub stats" /></a>
+### Education
 
-<a href="http://www.github.com/Azat-Farmanyan"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Azat-Farmanyan&stroke=3382ed&background=ffffff&ring=3382ed&fire=3382ed&currStreakNum=3382ed&currStreakLabel=3382ed&sideNums=3382ed&sideLabels=3382ed&dates=3382ed&hide_border=true" /></a>
+- **Angular In Depth** — Alte University, 2024  
+- **B.Sc. Computer Information Systems** — Samtskhe-Javakheti State University, 2018–2023  
+- [Angular Basic](https://www.hackerrank.com/certificates/3bb4899fe321) · [Angular Intermediate](https://www.hackerrank.com/certificates/6905c3d04f00) — HackerRank  
+- [JS/FE Course 2022](https://app.rs.school/certificate/azjkgokx) — RS School (top 46 / 600)
 
-<a href="http://www.github.com/Azat-Farmanyan"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=Azat-Farmanyan&bg_color=ffffff&color=3382ed&line=14b8a6&point=3382ed&area_color=ffffff&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="GitHub Commits Graph" /></a>
+---
 
-<a href="https://github.com/Azat-Farmanyan" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azat-Farmanyan&langs_count=10&title_color=3382ed&text_color=3382ed&icon_color=14b8a6&bg_color=ffffff&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+### Contact
+
+**Phone:** +995 (592) 477 775  
+**Email:** [azat.farmanyan905@gmail.com](mailto:azat.farmanyan905@gmail.com)  
+**Telegram:** [t.me/AzatFarmanyan](https://t.me/AzatFarmanyan)  
+**Portfolio:** [azatfarmanyan.netlify.app](https://azatfarmanyan.netlify.app/)
+
+---
+
+<p align="center">
+  <a href="https://github.com/Azat-Farmanyan">
+    <img height="160" src="https://github-readme-stats.vercel.app/api?username=Azat-Farmanyan&show_icons=true&count_private=true&theme=transparent&hide_border=true&title_color=3382ed&text_color=4b5563&icon_color=14b8a6" alt="GitHub stats" />
+  </a>
+  <a href="https://github.com/Azat-Farmanyan">
+    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azat-Farmanyan&layout=compact&langs_count=6&theme=transparent&hide_border=true&title_color=3382ed&text_color=4b5563" alt="Top languages" />
+  </a>
+</p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D36,50:1B4F72,100:1488CC&height=100&section=footer" width="100%" alt="" />
+</div>
